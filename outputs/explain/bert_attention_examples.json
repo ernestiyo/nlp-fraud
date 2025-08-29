@@ -1,0 +1,34 @@
+[
+  {
+    "sample_id": 0,
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.5250473022460938,
+    "top_attended_tokens": [
+      "change",
+      "statement",
+      "position",
+      "equivalent",
+      "flow",
+      "current",
+      "financial",
+      "statement"
+    ]
+  },
+  {
+    "sample_id": 1,
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.5248017311096191,
+    "top_attended_tokens": [
+      "loss",
+      "additional",
+      "report",
+      "flow",
+      "change",
+      "position",
+      "statement",
+      "page"
+    ]
+  }
+]
